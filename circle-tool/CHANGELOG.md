@@ -1,3 +1,6 @@
+## 1.2.5
+- mac and ios support
+
 ## 1.2.4
 - Port to 2.2091
 
