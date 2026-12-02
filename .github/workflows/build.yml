@@ -31,7 +31,7 @@ jobs:
         with:
           target: ${{ matrix.config.target }}
           upload: true
-          sdk: 6.0.0-beta.1
+          sdk: 6.1.0
 
   package:
     name: Package builds
