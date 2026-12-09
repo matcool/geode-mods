@@ -17,24 +17,15 @@ CPMAddPackage("gh:camila314/uibuilder#04d0075")
 add_subdirectory(nodes)
 
 if (WIN32)
-# 	# add_subdirectory(fast-format)
 	add_subdirectory(draw-divide)
-# 	add_subdirectory(jump-key)
-
 	add_subdirectory(max-window)
 	add_subdirectory(ingame-screenshot)
 endif()
 
 add_subdirectory(run-info)
 
-# if (NOT APPLE)
 
 add_subdirectory(scroll-zoom)
 
-# add_subdirectory(physics-btns)
 add_subdirectory(circle-tool)
-# add_subdirectory(reference-image)
-# add_subdirectory(song-search)
 add_subdirectory(song-preview)
-
-# endif()
